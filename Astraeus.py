@@ -1,2 +1,2 @@
+import NumPy, SciPy, AstroPy, Lightkurve
 
-test
